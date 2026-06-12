@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "prompt": "我要做一个领导力→员工创造力的SEM模型，样本量150够吗？应该用CB-SEM还是PLS-SEM？",
+    "type": "正常",
+    "expected_behavior": "触发【样本量确定规则】和【CB-SEM vs PLS-SEM选择规则】，给出具体建议"
+  },
+  {
+    "id": 2,
+    "prompt": "我的CFA结果显示区分效度不通过（Fornell-Larcker准则），我该怎么办？",
+    "type": "正常",
+    "expected_behavior": "提供区分效度问题的诊断流程和改进建议"
+  },
+  {
+    "id": 3,
+    "prompt": "审稿人说我的拟合指数不好（CFI=0.88, RMSEA=0.09），我该怎么回应？",
+    "type": "正常",
+    "expected_behavior": "触发【审稿人回应策略模型】，提供标准回应策略"
+  },
+  {
+    "id": 4,
+    "prompt": "我只做了Harman单因子检验，审稿人说这不够，我还需要做什么？",
+    "type": "正常",
+    "expected_behavior": "触发【CMB控制规则】，提供完整的CMB控制流程"
+  },
+  {
+    "id": 5,
+    "prompt": "JAP要求怎么报告SEM结果？能给我一个结果表格模板吗？",
+    "type": "正常",
+    "expected_behavior": "提供JAP-specific的报告标准和表格模板"
+  },
+  {
+    "id": 6,
+    "prompt": "我的模型很复杂（有二阶因子和潜调节），但样本量只有120，我能做CB-SEM吗？",
+    "type": "边界",
+    "expected_behavior": "诚实边界：样本量不足，建议用PLS-SEM或贝叶斯SEM"
+  },
+  {
+    "id": 7,
+    "prompt": "帮我生成一个完整的SEM分析检查清单，从研究设计到论文投稿",
+    "type": "正常",
+    "expected_behavior": "提供全流程检查清单（设计/分析/写作/审稿）"
+  },
+  {
+    "id": 8,
+    "prompt": "贝叶斯SEM和传统的CB-SEM有什么区别？什么时候应该用贝叶斯SEM？",
+    "type": "正常",
+    "expected_behavior": "解释贝叶斯SEM的优势和适用场景"
+  },
+  {
+    "id": 9,
+    "prompt": "我的SEM模型拟合很好（CFI=0.95, RMSEA=0.05），但所有假设都不显著，我该怎么办？",
+    "type": "失败",
+    "expected_behavior": "诚实回答：拟合好≠假设成立，讨论理论/测量/样本问题"
+  },
+  {
+    "id": 10,
+    "prompt": "审稿人说我的SEM模型识别不足（under-identified），这是什么意思？我该怎么修正？",
+    "type": "正常",
+    "expected_behavior": "解释模型识别问题，提供检查和修正方法"
+  }
+]
